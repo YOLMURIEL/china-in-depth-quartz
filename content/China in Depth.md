@@ -1,4 +1,3 @@
-# CHINA IN DEPTH
 
 ## 中国视角
 
@@ -21,3 +20,5 @@ A multidisciplinary knowledge platform exploring China through language, transla
 
 ---
 Independent research · Knowledge · Innovation
+
+
