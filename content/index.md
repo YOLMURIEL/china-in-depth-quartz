@@ -21,3 +21,6 @@ An open knowledge space exploring Chinese language, translation, culture, techno
 
 
 
+
+© 2026 Yolanda Muriel. All rights reserved.
+`![[2610117295749.standard-72.default.png]]`
