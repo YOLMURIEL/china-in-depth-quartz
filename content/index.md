@@ -10,7 +10,7 @@ An open knowledge space exploring Chinese language, translation, culture, techno
 
 - [[Chinese Language & Contrastive Grammar]]
 - [[一带一路 – Belt and Road Initiative|Political & Diplomatic Translation]]
-- [[03 Literary Translation]]
+- [[03 Literary Translation/鲁迅 Author - 孔乙己 Book. 呐喊 Collection|Literary Translation]]
 - [[Medical & Healthcare Translation]]
 - [[Translation Technology & AI]]
 - [[Legal & Economic Translation]]
