@@ -34,11 +34,13 @@
 
 ## A reflection on knowledge and social perception
 
-In this scene, Lu Xun exposes a society in which intellectual distinction becomes a target of ridicule. Kong Yiji's education, literary references and attachment to the identity of a learned man set him apart from those around him. Rather than recognising or understanding that difference, the crowd turns it into entertainment.
+What makes this scene particularly unsettling is that Kong Yiji has done nothing to provoke the people around him. He enters the tavern, orders his wine, pays for it and keeps to himself. He neither challenges them nor mocks them. Yet they immediately make him the object of their amusement.
 
-The scene suggests a subtle but enduring human contradiction: what distinguishes a person can also make them vulnerable to those who feel uncomfortable in its presence. Sometimes, instead of recognising value, people diminish what they cannot understand — or what silently reminds them of what they themselves have not cultivated.
+Their laughter is not a response to an offence, nor is it part of a mutual exchange. It is directed at someone who has no intention of engaging with them. They have already decided that he is someone to be laughed at.
 
-The final sentence is deliberately ironic. The tavern is filled with an atmosphere of happiness, but that collective amusement is built upon the humiliation of one individual.
+Lu Xun's scene raises a question that extends far beyond the tavern: why does a person's difference, vulnerability or refusal to conform so easily become an invitation for others to humiliate them? The target does not always have to do anything. Sometimes, simply being different is enough.
+
+There is also a revealing contrast between the crowd and Kong Yiji. He may be poor, socially marginalised and unable to defend his dignity convincingly, but **he still holds on to something the others seem unable to appreciate: his identity as a learned man**. His attachment to books and literary language may appear ridiculous to the crowd, but the reader is invited to question the crowd's own values.
 
 ## 读书人 — The value of being a learned person
 
