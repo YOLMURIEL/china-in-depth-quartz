@@ -46,8 +46,6 @@ One expression deserves particular attention: **读书人 (dúshūrén)**.
 
 Literally, it means “a person who reads” or “a person devoted to study”. However, its cultural meaning goes beyond the simple act of reading. It evokes the figure of the educated, cultivated person: someone whose learning, knowledge and familiarity with literature carry social and cultural significance.
 
-In the Chinese intellectual tradition, shaped in part by Confucian ideals and the historical prestige of scholarship, education has long been associated with personal cultivation, moral responsibility and social recognition.
-
 The respect attached to learning remains an important cultural ideal in many Asian societies, although its expression varies across countries and generations.
 
 Kong Yiji's tragedy lies partly in the distance between the identity he wishes to preserve — that of a 读书人 — and the social position to which he has been reduced. The crowd sees his weakness and makes fun of him; it fails to recognise the human value behind his learning.
