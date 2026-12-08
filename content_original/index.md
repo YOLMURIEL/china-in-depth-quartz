@@ -12,7 +12,7 @@ Welcome to China in Depth, an independent knowledge platform exploring China thr
 
 - [[Chinese Language & Contrastive Grammar]]
 - [[Political & Diplomatic Translation]]
-- [[Literary Translation]]
+- **[Literary](literary/index)**
 - [[Medical & Healthcare Translation]]
 - [[Translation Technology & AI]]
 - [[Legal & Economic Translation]]
