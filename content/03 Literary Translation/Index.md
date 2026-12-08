@@ -1,6 +1,7 @@
----
 
-## title: Literary
+---
+title: Literary
+---
 
 # Literary
 
