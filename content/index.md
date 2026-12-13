@@ -10,7 +10,7 @@ An open knowledge space exploring Chinese language, translation, culture, techno
 
 - [[Chinese Language & Contrastive Grammar]]
 - [[一带一路 – Belt and Road Initiative|Political & Diplomatic Translation]]
-- [[I
+- **[Literary](literary/index)**
 - [[Medical & Healthcare Translation]]
 - [[Translation Technology & AI]]
 - [[Legal & Economic Translation]]
