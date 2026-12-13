@@ -1,6 +1,6 @@
 
 ---
-title: Literary
+title: Index Literary
 ---
 
 # Literary
