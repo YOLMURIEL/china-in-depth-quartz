@@ -27,3 +27,6 @@
 春天
 
 In _I Love You_ (我爱你), Yu Xiuhua transforms ordinary domestic routines into an intimate meditation on love, vulnerability and the human condition.
+One of the poem's most striking metaphors is its final image: a wild grass growing among rice plants, living in fear of spring. By contrasting 稻子 (rice) and 稗子 (a wild grass commonly found in rice fields), Yu introduces a reflection on difference, vulnerability and the anxiety of belonging.
+
+Perhaps the most unexpected expression of love comes at the end. Rather than sending the beloved a book of poetry, the speaker would send a book about plants and crops, explaining the difference between rice and wild grass. Love becomes an invitation to share knowledge, to understand the natural world and, ultimately, to recognise another's fragility.
